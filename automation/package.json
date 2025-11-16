@@ -1,0 +1,13 @@
+{
+  "name": "poshmark-automation-engine",
+  "version": "1.0.0",
+  "description": "Playwright-based automation engine for Poshmark sharing",
+  "type": "module",
+  "main": "index.js",
+  "dependencies": {
+    "playwright": "^1.40.1",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "better-sqlite3": "^9.2.2"
+  }
+}

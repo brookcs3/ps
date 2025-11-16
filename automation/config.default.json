@@ -1,0 +1,37 @@
+{
+  "poshmarkUsername": "",
+  "dailyShareTarget": 8000,
+  "shareDelaySeconds": 5,
+  "randomizeTiming": true,
+  "randomizationPercent": 30,
+  "schedule": {
+    "enabled": true,
+    "activeHours": [9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+    "timezone": "America/Los_Angeles"
+  },
+  "poshParties": {
+    "enabled": true,
+    "autoShareToParties": true,
+    "partyTimes": ["09:00", "12:00", "16:00", "19:00"]
+  },
+  "communityEngagement": {
+    "enabled": true,
+    "shareOthersPerHour": 10,
+    "followUsersPerDay": 50,
+    "likeItemsPerDay": 100
+  },
+  "safety": {
+    "pauseAtShareCount": 8500,
+    "slowDownAtShareCount": 7500,
+    "autoPauseOnCaptcha": true,
+    "maxCaptchaPerDay": 5,
+    "shareJailRecoveryHours": 24
+  },
+  "behavior": {
+    "scrollSpeed": "natural",
+    "mouseMovements": true,
+    "occasionalPauses": true,
+    "pauseProbability": 0.05,
+    "longPauseDuration": [5000, 15000]
+  }
+}

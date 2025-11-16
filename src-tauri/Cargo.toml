@@ -1,0 +1,20 @@
+[package]
+name = "poshmark-share-bot"
+version = "1.0.0"
+description = "Educational proof-of-concept desktop app for automated Poshmark sharing"
+authors = ["you"]
+license = ""
+repository = ""
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "1.5", features = [] }
+
+[dependencies]
+tauri = { version = "1.5", features = [ "fs-read-file", "fs-read-dir", "fs-create-dir", "fs-write-file", "dialog-all", "notification-all", "shell-open"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1", features = ["full"] }
+
+[features]
+custom-protocol = ["tauri/custom-protocol"]
